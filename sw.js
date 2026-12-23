@@ -1,4 +1,4 @@
-const VERSION=81;
+const VERSION=82;
 const CACHE='cash-flow-offline-v'+VERSION;
 const ROOT=new URL('./',self.location.href);
 const SHELL=new URL('index.html',ROOT).href;
